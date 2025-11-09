@@ -21,9 +21,7 @@ type = 0 → White Wine
 
 ⚙️ Features Used Feature Description fixed acidity Tartaric acid content volatile acidity Acetic acid content citric acid Citric acid content residual sugar Amount of sugar after fermentation chlorides Salt content free sulfur dioxide SO₂ not bound to other molecules total sulfur dioxide Total amount of SO₂ density Density of the wine pH Acidity/alkalinity level sulphates Wine preservative content alcohol Alcohol percentage quality Quality score (0–10) 🧠 Model Architecture
 
-A simple feed-forward Neural Network built using Keras.Sequential:
-
-Layer Type Activation Neurons 1 Dense (Input Layer) ReLU 12 2 Dense (Hidden Layer) ReLU 9 3 Dense (Output Layer) Sigmoid 1
+A simple feed-forward Neural Network built using Keras.Sequential.
 
 Loss Function: Binary Crossentropy Optimizer: Adam Metric: Accuracy
 
